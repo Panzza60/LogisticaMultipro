@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistica MultiPro S.A.S.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #646363;
+        }
+        header {
+            background: linear-gradient(135deg, #01264b 0%, #01264b 0%);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        nav {
+
+            background-color: #f8f9fa;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #edecf1 0%;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #01264b 0%;
+        }
+        .hero {
+            background: linear-gradient(135deg, #01264b 0%, #01264b 0%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: white;
+            color: #01264b 0%;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background: white;
+            border: 2px solid rgba(6, 6, 241, 0.4);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: box-shadow 0.3s;
+            color: rgb(5, 5, 133);
+        }
+        .service-card:hover {
+            box-shadow: 0 4px 15px #0205b8 0%(0, 102, 204, 0.2);
+        }
+        .service-card i {
+            font-size: 2.5em;
+            color: #01184b 0%;
+            margin-bottom: 10px;
+        }
+        .service-card h3 {
+            color: #01264b 0%;
+            margin-bottom: 10px;
+        }
+        .contact-section {
+            background-color: #01264b;
+            padding: 5px 500px;
+            text-align: center;
+            padding: 30px 20px;
+            text-align: center;
+            color: white;
+        }
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+        .contact-item {
+            padding: 20px;
+        }
+        .contact-item i {
+            font-size: 2em;
+            color: #f4f5f7;
+            margin-bottom: 10px;
+        }
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+        }       
+        .social-links {
+            background-color: #01264b;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .social-links a {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background-color: white;
+            color: #01264b;
+            border-radius: 50%;
+            line-height: 50px;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 1.3em;
+            transition: transform 0.3s;
+        }
+        .social-links a:hover {
+            transform: scale(1.1);
+        }
+        footer {
+            background-color: #01264b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 60px;
+            font-size: 1.8em;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(26, 5, 218, 0.3);
+            transition: transform 0.3s;
+        }
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 480px) {
+            header h1 { font-size: 1.6em; }
+            .hero { padding: 40px 12px; }
+            .hero h2 { font-size: 1.4em; }
+            nav a { margin: 0 10px; font-size: 0.95em; }
+        }
+    </style>
+</head>
+
+
+<footer>
+    
+<footer class="footer-logo">
+  <a href="foto">
+            <img src="fotos/Logo.jpeg" alt="Logo de Mi Empresa" width="300"></a>
+            
+           
+</footer>
+ 
+</footer>
+
+
+
+
+
+
+<body>
+
+ <!-- Titulo -->
+
+    <header>
+        <br>
+        <h1>Logistica MultiPro S.A.S.</h1>
+        <br>
+        <h3>Baños Portátiles y Sillas para tus Eventos</h3>
+    </header>
+
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="foto">
+            <br>
+            <br>
+            <img src="fotos/3.jpeg" alt="Logo de Mi Empresa" width="700" height="500"></a>
+            <img src="fotos/2.jpeg" alt="Logo de Mi Empresa" width="700" height="500"></a>
+    </nav>
+
+
+     <!-- Subtitulo -->
+    
+    <section class="hero">
+        <h2>TU EVENTO, NUESTRA PRIORIDAD</h2>
+        <h3>Excelecia logistica y compromiso ambiental</h3>
+        <br>
+        <br>
+        <p>Baños portátiles de calidad y sillas cómodas para toda clase de eventos</p>
+        <a href="#contacto" class="btn">Cotizar Ahora</a>
+    </section>
+
+    <br>
+    <br>
+    <br>
+
+
+ <section class="Text">
+        <h1>Compromiso, Excelencia, Calidad y Vida </h1>
+        <br>
+
+        <div 
+        h3>En <b>Logistica MultiPro S.A.S.</b> ofrecemos soluciones integrales para eventos,
+         operativa, puntualidad y un fuerte compromiso con la vida, la salud y el medio ambiente.
+         Nuestro equipo esta altamente capacitado y uniformado, garantizando un servicio prospero
+         cada detalle cuenta para nosotros, su evento no es solo un trabajo: Es nuestra prioridad
+ </h3>
+        </div>
+        <style>
+            .Text {
+                background-color: #01264b ;
+                padding: 60px 20px;
+                text-align: center; 
+                color: white;
+                max-width: 1400px;
+                margin: 0 auto;
+                border-radius: 8px;
+            }
+        </style>
+    </section>
+
+    <!-- Nuestros Servicios -->
+
+    <section class="Nuestros_Servicios">
+        <section id="Nuestros_Servicios" class="Nuestros_Servicios"></section>
+        <div class="service-card"> 
+            <h1>Nuestros Servicios</h1>
+        </div>
+
+        <br>
+        <style>
+            .Nuestros_Servicios {
+                
+                padding: 10px 10px;
+                height: 70px;
+                text-align: center; 
+                color: rgb(5, 72, 196);
+                max-width: 450px;
+                margin: 0 auto;
+                border-radius: 8px;
+            }
+        </style>
+
+
+    </section>
+    <br>
+    <br>
+    <br>
+
+    <section id="servicios" class="services">
+        <div class="service-card">
+            <i class="fas fa-restroom"></i>
+            <h3>Baños Portátiles</h3>
+            <p>Baños portátiles higiénicos y modernos para eventos de cualquier tamaño.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-chair"></i>
+            <h3>Sillas para Eventos</h3>
+            <p>Amplia variedad de sillas cómodas para bodas, conferencias y celebraciones.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-handshake"></i>
+            <h3>Servicio Profesional</h3>
+            <p>Equipo profesional disponible para instalación y mantenimiento de equipos.</p>
+        </div>
+    </section>
+   
+
+    <!-- Fotos Baños -->
+
+
+    <section class="Nuestros_Servicios">
+    
+        <section id="Nuestros_Servicios" class="Nuestros_Servicios"></section>
+        <div class="service-card"> 
+            <h2>Baños Portátiles</h2>
+            <style>
+                .service-card img {
+                    width: 100%;
+                    height: 280px;
+                    object-fit: cover;
+                    display: block;
+                    transition: transform 0.5s;
+                    border-radius: 10px;
+                    padding: auto;
+                }
+                .service-card:hover img {
+                    transform: scale(1.05);
+                    border-radius: 10px;
+                }
+            </style>
+        </div>
+        
+    </section>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <section id="servicios" class="services">
+        <div class="service-card">
+            <img src="fotos/baños/1.jpeg" alt="Baños portátiles en evento">
+            <style>
+                .service-card img {
+                    width: 270px;  /* Ancho fijo */
+                    height: 260px; /* Alto fijo (mismo que el ancho para un cuadrado) */
+                    object-fit: cover; /* Recorta y rellena el espacio, manteniendo proporción */
+                    object-position: center; /* Muestra el centro de la imagen */
+                }
+
+            </style>
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/baños/1.jpeg" alt="Baños portátiles en evento">
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/baños/1.jpeg" alt="Baños portátiles en evento">
+        </div>
+
+        
+    </section>
+
+
+
+
+
+    <!-- Fotos Sillas -->
+
+
+    <section class="Nuestros_Servicios">
+    
+        <section id="Nuestros_Servicios" class="Nuestros_Servicios"></section>
+        <div class="service-card"> 
+            <h2>Sillas para Eventos</h2>
+
+            
+            </style>
+        </div>
+    </section>
+    <br>
+    <br>
+    <br>
+    <br>
+     
+    <section id="servicios" class="services">
+        <div class="service-card">
+            <img src="fotos/sillas/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/sillas/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/sillas/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+    </section>
+
+
+    <!-- Fotos Sillas -->
+
+
+     <section class="Nuestros_Servicios">
+    
+        <section id="Nuestros_Servicios" class="Nuestros_Servicios"></section>
+        <div class="service-card"> 
+            <h2>Lava Manos</h2>
+
+            
+            </style>
+        </div>
+    </section>
+    <br>
+    <br>
+    <br>
+    <br>
+     
+    <section id="servicios" class="services">
+        <div class="service-card">
+            <img src="fotos/lava manos/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/lava manos/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+         <div class="service-card">
+            <img src="fotos/lava manos/1.jpeg" alt="Sillas para eventos">
+        </div>
+
+    </section>
+
+
+     <!-- Cobertura Nacional-->
+
+    <section class="hero">
+        <h2>Cobertura Nacional</h2>
+        <p>Operamos desde Talaigua Nuevo Bolivar para toda Colombia.</p>
+        <button type="Bolivar">Bolivar</button>
+        <button type="Magdalena">Magdalena</button>
+        <button type="Cesar">Cesar</button>
+        <button type="Atlantico">Atlantico</button>
+        <button type="Cundinamarca">Cundinamarca</button>
+        <button type="Santander">Santander</button>
+
+        <style>
+            button {
+                background-color: oklch(56.843% 0.17999 254.816);
+                color: rgb(255, 255, 255);
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 1em;
+                transition: background-color 0.3s;
+            }
+            button:hover {
+                background-color: #0052a3;
+            }
+        </style>
+    </section>
+
+    <br>
+    <br>
+    <br>
+    <!-- Contacto -->
+
+    <section id="contacto" class="contact-section">
+        <br>
+        <h1>Logistica MultiPro S.A.S.</h1>
+        <br>
+        <h2>Contacto</h2>
+        <div class="contact-info">
+            
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <a href=" Correo "> Correo </a>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3 id="Ubicacion"></h3>
+                <p>Carrera 3 # 15-04 -   Talaigua Nuevo Bolivar</p>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-whatsapp"></i>
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/3229108852" target="_blank">Chatea con nosotros</a>
+        </div>
+    </section>
+
+<br>
+<br>
+    <!-- Redes Sociales -->
+
+    <section class="social-links">
+        <h2>Síguenos en Redes Sociales</h2>
+        <br>
+        <br>
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+
+    </section>
+
+   
+
+    
+
+
+    <!-- Boton de WhatsApp -->
+
+    <a href="https://wa.me/3229108852" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <h2>Logistica MultiPro S.A.S.</h2>
+        <br>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+        <p>&copy; Desarrollado para tu Servicio</p>
+    </footer>
+</body>
+</html>
